@@ -1,0 +1,53 @@
+body {
+    background-color: #2A2A2A; /* Cor de fundo do ChatGPT */
+    color: #ffffff; /* Ajuste o texto para branco ou outra cor que contraste bem */
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+h1, p {
+    text-align: center;
+    padding: 20px;
+}
+  
+.navbar {
+  margin-bottom: 20px;
+}
+  
+.container {
+  max-width: 600px;
+}
+
+  
+
+.navbar {
+  background-color: #242424; /* Cor da navbar (5% mais escura) */
+  transition: background-color 0.3s ease; /* Efeito de transição para a cor de fundo da navbar */
+}
+
+.navbar:hover {
+  background-color: #2a2a2a; /* Leve escurecimento da navbar ao passar o mouse */
+}
+
+/* Estilizando os links da navbar */
+.navbar-nav .nav-item .nav-link {
+  color: white !important;
+  transition: transform 0.3s ease, color 0.3s ease; /* Transição suave para transformação e cor */
+}
+
+.navbar-nav .nav-item:hover .nav-link {
+  transform: translateY(-5px); /* Faz o link subir 5 pixels */
+  color: #bbbbbb !important; /* Altera a cor do texto ao passar o mouse */
+}
+
+/* Estilizando o ícone da navbar */
+.navbar-brand img {
+  width: auto;
+  margin-left: 0;
+  max-width: 300px;
+  transition: transform 0.3s ease; /* Transição suave para a transformação do ícone */
+}
+
+.navbar-brand:hover img {
+  transform: translateY(-5px); /* O ícone sobe 5 pixels */
+}

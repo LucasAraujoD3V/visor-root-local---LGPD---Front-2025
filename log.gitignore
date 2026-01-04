@@ -1,0 +1,9 @@
+# Diretórios a serem ignorados
+node_modules/
+uploads/
+
+# Arquivos de log
+*.log
+
+# Arquivos temporários
+*.tmp
